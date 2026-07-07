@@ -21,5 +21,5 @@ while True:
     elif guess < target_number:
         print("猜小了，再猜一次")
     else:
-        print(f"猜对了,你共猜了{guess_number}次")
+        print("猜对了,你共猜了{guess_number}次")
         break
